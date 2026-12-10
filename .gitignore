@@ -1,0 +1,17 @@
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+data/
+checkpoints/
+instance/
+uploads/
+*.pt
+*.pth
+.env
+.env.*
+!.env.example
+*.log
+
+reports/*
+!reports/README.md

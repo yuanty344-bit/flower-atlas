@@ -1,0 +1,1959 @@
+[
+  {
+    "id": 1,
+    "name": "美丽月见草",
+    "scientific": "Oenothera speciosa",
+    "family": "柳叶菜科",
+    "habit": "多年生草本，常成片铺展；适合日照充足、排水良好的地面。",
+    "features": [
+      "四片宽花瓣围成浅杯，白至粉红色，花脉较深",
+      "花心黄绿，柱头顶端分成十字形四裂"
+    ],
+    "comparison": "与报春花相比，它通常是四瓣而非五瓣，花脉也更明显。",
+    "tip": "四片宽花瓣围成浅杯，白至粉红色，花脉较深。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/oenothera-speciosa/"
+      },
+      {
+        "label": "中国科学院华南植物园",
+        "url": "https://scbg.cas.cn/kp/202307/t20230704_6804251.html"
+      }
+    ],
+    "aliases": [
+      "粉花月见草",
+      "美丽晚樱草"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "硬叶兜兰",
+    "scientific": "Paphiopedilum micranthum",
+    "family": "兰科",
+    "habit": "地生兰，叶片较厚；生境多为湿润、通风的石灰岩山地。",
+    "features": [
+      "下方唇瓣膨大成粉白色囊袋，形似小鞋",
+      "上方花瓣带网状纹，基部叶面常有深浅相间的斑纹"
+    ],
+    "comparison": "与杏黄兜兰同有囊状唇瓣，但杏黄兜兰通常通体黄色。",
+    "tip": "下方唇瓣膨大成粉白色囊袋，形似小鞋。",
+    "sources": [
+      {
+        "label": "中国植物志 · 硬叶兜兰",
+        "url": "https://www.iplant.cn/info/Paphiopedilum%20micranthum"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "风铃草",
+    "scientific": "Campanula medium",
+    "family": "桔梗科",
+    "habit": "常作二年生草花，直立生长；偏好凉爽、向阳的花境。",
+    "features": [
+      "花冠合生成宽钟形，花口分成五裂",
+      "多朵花沿直立花茎排列，常见紫、蓝、粉或白色"
+    ],
+    "comparison": "桔梗开花后更像平展的五角星，风铃草仍保留明显钟筒。",
+    "tip": "花冠合生成宽钟形，花口分成五裂。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/campanula-medium/"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "香豌豆",
+    "scientific": "Lathyrus odoratus",
+    "family": "豆科",
+    "habit": "一年生攀缘草本，以卷须攀附；喜凉爽，常用于篱架和切花。",
+    "features": [
+      "蝶形花有一片较大的旗瓣，两侧花瓣像翅膀",
+      "茎叶间可见卷须，花常成小簇，花瓣边缘有波褶"
+    ],
+    "comparison": "与福禄考相比，香豌豆的花左右对称，绝不是平面的五瓣圆花。",
+    "tip": "蝶形花有一片较大的旗瓣，两侧花瓣像翅膀。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/lathyrus-odoratus/"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "金盏花",
+    "scientific": "Calendula officinalis",
+    "family": "菊科",
+    "habit": "常作一年生草花，株型较低；偏好充足日照和较凉爽天气。",
+    "features": [
+      "橙黄或金黄色花头，外围舌状花排成一圈或多圈",
+      "叶片较宽、长圆形，边缘不像万寿菊那样细裂"
+    ],
+    "comparison": "万寿菊多有羽状分裂的叶片；金盏花的叶片基本完整。",
+    "tip": "橙黄或金黄色花头，外围舌状花排成一圈或多圈。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/calendula-officinalis/"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "卷丹百合",
+    "scientific": "Lilium lancifolium",
+    "family": "百合科",
+    "habit": "具鳞茎的多年生草本；花茎直立，常用于庭院花境。",
+    "features": [
+      "橙红色花被片明显向后翻卷，散布深色斑点",
+      "花朵常下垂，雄蕊伸得很长，叶腋可见深色珠芽"
+    ],
+    "comparison": "与嘉兰相比，卷丹不靠叶尖卷须攀爬，花瓣边缘也较平整。",
+    "tip": "橙红色花被片明显向后翻卷，散布深色斑点。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/lilium-lancifolium/"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "蝴蝶兰",
+    "scientific": "Phalaenopsis（园艺类群）",
+    "family": "兰科",
+    "habit": "附生兰，常作室内盆花；喜欢温暖、散射光和通风环境。",
+    "features": [
+      "花瓣宽而展开，整体轮廓像张开的蝴蝶",
+      "花朵沿弯曲花梗排列，中央唇瓣比两侧花瓣小"
+    ],
+    "comparison": "卡特兰的唇瓣通常更大、更卷曲；蝴蝶兰整体花面较平展。",
+    "tip": "花瓣宽而展开，整体轮廓像张开的蝴蝶。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/phalaenopsis/"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "鹤望兰",
+    "scientific": "Strelitzia reginae",
+    "family": "鹤望兰科",
+    "habit": "多年生草本，叶片硬挺；常见于温暖地区庭院与切花。",
+    "features": [
+      "橙色萼片与蓝色花瓣从舟形苞片中伸出",
+      "花序横向伸展，轮廓像鸟头与竖起的冠羽"
+    ],
+    "comparison": "与美人蕉不同，鹤望兰有清晰的横向舟形苞片。",
+    "tip": "橙色萼片与蓝色花瓣从舟形苞片中伸出。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/strelitzia-reginae/"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "乌头",
+    "scientific": "Aconitum（乌头属）",
+    "family": "毛茛科",
+    "habit": "多年生草本，常见于凉爽山地；花序直立，叶片掌状分裂。",
+    "features": [
+      "花的上方萼片隆起成头盔形，常呈蓝紫色",
+      "花沿茎成串排列，下部花朵通常先开放"
+    ],
+    "comparison": "飞燕草花后方有细长距，乌头最突出的结构是顶部盔形萼片。",
+    "tip": "花的上方萼片隆起成头盔形，常呈蓝紫色。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/aconitum/"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "蓝刺头",
+    "scientific": "Echinops（蓝刺头属）",
+    "family": "菊科",
+    "habit": "多年生草本，常用于向阳、排水好的花境；花头也可作干花。",
+    "features": [
+      "许多细小管状花密集组成近球形花头",
+      "花头蓝灰至紫蓝色，叶片常深裂并有刺状边缘"
+    ],
+    "comparison": "刺芹的花头下方通常有醒目的星状苞片，蓝刺头更像完整圆球。",
+    "tip": "许多细小管状花密集组成近球形花头。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/echinops-ritro/"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "金鱼草",
+    "scientific": "Antirrhinum majus",
+    "family": "车前科",
+    "habit": "常作一年生或二年生草花；花茎直立，适合凉爽季节观赏。",
+    "features": [
+      "花冠分上下两唇，下唇鼓起，使花口看似闭合",
+      "多朵花沿花茎排列，花色丰富，基部叶片狭长"
+    ],
+    "comparison": "毛地黄的花口敞开且呈长筒形，金鱼草的花口像两片合拢的嘴唇。",
+    "tip": "花冠分上下两唇，下唇鼓起，使花口看似闭合。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/antirrhinum-majus/"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "款冬",
+    "scientific": "Tussilago farfara",
+    "family": "菊科",
+    "habit": "具地下根茎的多年生草本，常见于湿润裸地；通常先花后叶。",
+    "features": [
+      "黄色花头单生在短花茎顶端，外围细舌状花很多",
+      "开花时花茎有鳞片状小叶，宽大的叶片随后才明显长出"
+    ],
+    "comparison": "蒲公英开花时通常已有贴地叶丛，款冬花茎有明显鳞片。",
+    "tip": "黄色花头单生在短花茎顶端，外围细舌状花很多。",
+    "sources": [
+      {
+        "label": "英国皇家园艺学会",
+        "url": "https://www.rhs.org.uk/plants/18563/tussilago-farfara/details"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "帝王花",
+    "scientific": "Protea cynaroides",
+    "family": "山龙眼科",
+    "habit": "常绿灌木，原产南非；适应日照足、通气排水好的环境。",
+    "features": [
+      "巨大的碗状花头外有一圈宽厚的粉红或白色苞片",
+      "中央密集小花形成绒垫状花心，叶片宽而革质"
+    ],
+    "comparison": "看起来像花瓣的外围结构主要是苞片，花头比多数菊科花更厚重。",
+    "tip": "巨大的碗状花头外有一圈宽厚的粉红或白色苞片。",
+    "sources": [
+      {
+        "label": "英国皇家园艺学会",
+        "url": "https://www.rhs.org.uk/plants/13930/protea-cynaroides/details"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "矛叶蓟",
+    "scientific": "Cirsium vulgare",
+    "family": "菊科",
+    "habit": "常为二年生草本，茎叶多刺；可见于草地、路旁和扰动地。",
+    "features": [
+      "紫色细管状花从带尖刺的卵状总苞中伸出",
+      "叶片深裂，各裂片末端硬刺明显，茎也常有刺翼"
+    ],
+    "comparison": "蓝刺头的花头近圆球，蓟类则常是刺状基座托着一簇紫色花丝。",
+    "tip": "紫色细管状花从带尖刺的卵状总苞中伸出。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/cirsium-vulgare/"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "黄菖蒲",
+    "scientific": "Iris pseudacorus",
+    "family": "鸢尾科",
+    "habit": "多年生湿生植物，常见于池塘边与浅水处；叶片直立成丛。",
+    "features": [
+      "黄色花有三片较大的下垂外花被片",
+      "叶片像剑，成扇状排列，花被基部常有深色纹"
+    ],
+    "comparison": "与萱草相比，黄菖蒲的花被片大小和朝向分成两组，花形不呈均匀六瓣漏斗。",
+    "tip": "黄色花有三片较大的下垂外花被片。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "金莲花",
+    "scientific": "Trollius（园艺类群）",
+    "family": "毛茛科",
+    "habit": "多年生草本，多适应凉爽、湿润环境；叶片掌状分裂。",
+    "features": [
+      "黄色至橙色的花被层层包拢，花形像圆球或小碗",
+      "花常单生在较长花梗顶端，中央可见密集细小花瓣与雄蕊"
+    ],
+    "comparison": "旱金莲有圆盾形叶和花距；本类金莲花的叶片分裂明显。",
+    "tip": "黄色至橙色的花被层层包拢，花形像圆球或小碗。",
+    "sources": [
+      {
+        "label": "罗斯托克大学植物园",
+        "url": "https://www.garten.uni-rostock.de/ihr-besuch/pflanze-des-monats/2011/trollblume-trollius-europaeus/"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "紫松果菊",
+    "scientific": "Echinacea purpurea",
+    "family": "菊科",
+    "habit": "多年生草本，常见于日照充足的花境；花头能吸引访花昆虫。",
+    "features": [
+      "中央花盘隆起成带刺感的锥形，常呈橙褐色",
+      "外围粉紫色舌状花向外伸展或略向下垂"
+    ],
+    "comparison": "黑心菊的外围多为黄色，紫松果菊常见粉紫色且中央锥体更突出。",
+    "tip": "中央花盘隆起成带刺感的锥形，常呈橙褐色。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "六出花",
+    "scientific": "Alstroemeria（园艺类群）",
+    "family": "六出花科",
+    "habit": "多年生草本，有地下贮藏器官；常用作切花，喜较凉爽环境。",
+    "features": [
+      "六片花被组成漏斗形花，其中内轮部分花被有深色条纹",
+      "同一花梗上常分枝开出多朵花，叶片有扭转特征"
+    ],
+    "comparison": "百合通常没有这种集中在部分内轮花被上的细密条纹。",
+    "tip": "六片花被组成漏斗形花，其中内轮部分花被有深色条纹。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/alstroemeria/"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "桔梗",
+    "scientific": "Platycodon grandiflorus",
+    "family": "桔梗科",
+    "habit": "多年生草本，叶片卵状至披针形；适合向阳或轻度半阴花境。",
+    "features": [
+      "花蕾鼓成气球状，开放后形成五角星形花冠",
+      "蓝紫色最常见，花瓣上有清楚的放射状脉纹"
+    ],
+    "comparison": "与风铃草相比，开放后的桔梗花口更平展，气球状花蕾尤其有辨识度。",
+    "tip": "花蕾鼓成气球状，开放后形成五角星形花冠。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/platycodon-grandiflorus/"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "白花马蹄莲",
+    "scientific": "Zantedeschia aethiopica",
+    "family": "天南星科",
+    "habit": "多年生草本，喜湿润环境；叶片大，常用于水边或切花。",
+    "features": [
+      "白色佛焰苞卷成漏斗，包围黄色肉穗花序",
+      "叶片为箭形或戟形，叶柄较长"
+    ],
+    "comparison": "白色部分不是普通花瓣；红掌的佛焰苞更平展，肉穗花序也更外露。",
+    "tip": "白色佛焰苞卷成漏斗，包围黄色肉穗花序。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/zantedeschia-aethiopica/"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "嘉兰",
+    "scientific": "Gloriosa superba",
+    "family": "秋水仙科",
+    "habit": "块茎多年生攀缘植物；叶尖延伸成卷须，适应温暖环境。",
+    "features": [
+      "狭长花被片强烈向后翻卷，边缘呈波浪状",
+      "花常有红黄双色，雄蕊向四周伸开，像火焰上扬"
+    ],
+    "comparison": "卷丹百合虽也反卷，但没有用于攀附的叶尖卷须。",
+    "tip": "狭长花被片强烈向后翻卷，边缘呈波浪状。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/gloriosa-superba/"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "山萝卜",
+    "scientific": "Scabiosa（园艺类群）",
+    "family": "忍冬科",
+    "habit": "多为草本，常见于开阔花境；细长花梗托起独立花头。",
+    "features": [
+      "花头由密集小花组成，外围小花通常更大",
+      "细长花柱或雄蕊伸出，花面像插着细针的小垫子"
+    ],
+    "comparison": "与蓝刺头相比，花头通常较扁，边缘有一圈较大的波瓣。",
+    "tip": "花头由密集小花组成，外围小花通常更大。",
+    "sources": [
+      {
+        "label": "北卡州立大学 · 山萝卜属代表种",
+        "url": "https://plants.ces.ncsu.edu/plants/scabiosa-atropurpurea/"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "棋盘花贝母",
+    "scientific": "Fritillaria meleagris",
+    "family": "百合科",
+    "habit": "具鳞茎的多年生草本，喜春季湿润、较凉爽的环境。",
+    "features": [
+      "单朵或少数花下垂成钟形，花被上有棋盘格样斑纹",
+      "叶片狭长，沿细茎疏生，花色多为紫褐或白色"
+    ],
+    "comparison": "普通风铃草没有如此规则的深浅方格，叶片形状也不同。",
+    "tip": "单朵或少数花下垂成钟形，花被上有棋盘格样斑纹。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/fritillaria-meleagris/"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "红姜花",
+    "scientific": "Alpinia purpurata",
+    "family": "姜科",
+    "habit": "热带多年生草本，叶片大而长；喜欢温暖、湿润的环境。",
+    "features": [
+      "直立花序呈火炬状，外层覆瓦状红色苞片很醒目",
+      "真正的小花多为白色，藏在苞片之间"
+    ],
+    "comparison": "火炬状红色主要来自苞片；不能只把整段红色花序当作一朵花。",
+    "tip": "直立花序呈火炬状，外层覆瓦状红色苞片很醒目。",
+    "sources": [
+      {
+        "label": "新加坡国家公园局",
+        "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/6/1645"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "葡萄风信子",
+    "scientific": "Muscari（园艺类群）",
+    "family": "天门冬科",
+    "habit": "小型球根花卉，叶片细长；常在春季成片开放。",
+    "features": [
+      "许多蓝紫色小花密集排成短圆锥，像一串葡萄",
+      "单花为小壶形，花口常有浅色边，顶部小花颜色较淡"
+    ],
+    "comparison": "普通风信子的单花更大、裂片展开，葡萄风信子的花仍像闭拢的小壶。",
+    "tip": "许多蓝紫色小花密集排成短圆锥，像一串葡萄。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/muscari/"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "虞美人",
+    "scientific": "Papaver rhoeas",
+    "family": "罂粟科",
+    "habit": "一年生草本，适合凉爽、向阳环境；花茎细长并常有毛。",
+    "features": [
+      "花瓣薄如皱纸，常为四瓣，红色品种常见深色基斑",
+      "花心有密集深色雄蕊，中央子房顶端呈扁盘状"
+    ],
+    "comparison": "花菱草叶片细裂且花心结构不同；不能只凭红色判作虞美人。",
+    "tip": "花瓣薄如皱纸，常为四瓣，红色品种常见深色基斑。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/papaver-rhoeas/"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "羽状鸡冠花",
+    "scientific": "Celosia argentea（羽状花序类群）",
+    "family": "苋科",
+    "habit": "常作一年生草花，喜温暖和日照；常用于花坛与盆栽。",
+    "features": [
+      "红、橙、黄色小花密集组成蓬松的羽毛状花序",
+      "花序顶端尖，沿主轴向上收拢，叶片多为完整披针形"
+    ],
+    "comparison": "与扁平、褶皱的鸡冠状品种不同，本类花序像竖起的羽毛。",
+    "tip": "红、橙、黄色小花密集组成蓬松的羽毛状花序。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/celosia-argentea/"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "无茎龙胆",
+    "scientific": "Gentiana acaulis",
+    "family": "龙胆科",
+    "habit": "低矮多年生草本，常见于凉爽高山环境；叶片贴近地面。",
+    "features": [
+      "深蓝色花冠像短而宽的喇叭，花口五裂",
+      "花筒内有绿色或深色斑纹，花几乎贴着叶丛开放"
+    ],
+    "comparison": "桔梗更像平展的星形，龙胆保留较深的喇叭筒。",
+    "tip": "深蓝色花冠像短而宽的喇叭，花口五裂。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/gentiana-acaulis/"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "洋蓟",
+    "scientific": "Cynara cardunculus（洋蓟类群）",
+    "family": "菊科",
+    "habit": "大型多年生草本，叶片灰绿并深裂；适合日照充足的环境。",
+    "features": [
+      "成熟花头有层层厚苞片，中央开出紫色管状花",
+      "植株叶片很大，花头比常见蓟类厚重"
+    ],
+    "comparison": "蓟的总苞通常细长多刺，洋蓟的苞片宽厚，像层叠的鳞片。",
+    "tip": "成熟花头有层层厚苞片，中央开出紫色管状花。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/cynara-cardunculus/"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "须苞石竹",
+    "scientific": "Dianthus barbatus",
+    "family": "石竹科",
+    "habit": "常作二年生草花，又称美国石竹；适合凉爽、向阳的花境。",
+    "features": [
+      "许多小花在茎端形成较平的密集花簇",
+      "花瓣边缘有细齿，常有深浅双色环纹或花眼"
+    ],
+    "comparison": "康乃馨的单花更大、常为重瓣；本类重点看成簇小花与细齿瓣缘。",
+    "tip": "许多小花在茎端形成较平的密集花簇。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/dianthus-barbatus/"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "康乃馨",
+    "scientific": "Dianthus caryophyllus（园艺品种）",
+    "family": "石竹科",
+    "habit": "多年生草本，常作切花；茎有明显节，叶片狭长而灰绿。",
+    "features": [
+      "花瓣边缘有不规则锯齿或流苏，重瓣品种花层丰富",
+      "花下方有较长的筒状花萼"
+    ],
+    "comparison": "与玫瑰相比，康乃馨瓣缘更碎，叶片细长且通常没有玫瑰式复叶。",
+    "tip": "花瓣边缘有不规则锯齿或流苏，重瓣品种花层丰富。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/dianthus-caryophyllus/"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "宿根福禄考",
+    "scientific": "Phlox paniculata",
+    "family": "花荵科",
+    "habit": "多年生草本，株型直立；夏季常在花境中形成大团花色。",
+    "features": [
+      "五裂花冠平展，中央有细小花眼，花冠下部连成长筒",
+      "许多花在茎端聚成圆锥状花簇，叶片对生"
+    ],
+    "comparison": "香豌豆是左右对称的蝶形花，本类小花近圆形，五裂大致均匀。",
+    "tip": "五裂花冠平展，中央有细小花眼，花冠下部连成长筒。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/phlox-paniculata/"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "大马士革黑种草",
+    "scientific": "Nigella damascena",
+    "family": "毛茛科",
+    "habit": "一年生草本，叶片细裂；适合日照充足、排水好的花坛。",
+    "features": [
+      "蓝、白或粉色花外包围一圈细丝状苞叶",
+      "花心有复杂的花瓣与雄蕊结构，花后形成膨大的蒴果"
+    ],
+    "comparison": "“雾状”细叶包围花朵是关键，比单看蓝色花瓣更可靠。",
+    "tip": "蓝、白或粉色花外包围一圈细丝状苞叶。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/nigella-damascena/"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "波斯菊",
+    "scientific": "Cosmos bipinnatus",
+    "family": "菊科",
+    "habit": "一年生草本，株型轻盈；喜日照，常成片用于花海。",
+    "features": [
+      "黄色小花盘外围有宽大的粉、白或紫红色舌状花",
+      "叶片极细，羽状分裂，看起来像绿色丝线"
+    ],
+    "comparison": "大丽花的叶片较宽，波斯菊最容易确认的特征是细丝状叶。",
+    "tip": "黄色小花盘外围有宽大的粉、白或紫红色舌状花。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/cosmos-bipinnatus/"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "高山刺芹",
+    "scientific": "Eryngium alpinum",
+    "family": "伞形科",
+    "habit": "多年生草本，常用于向阳花境和干花；花序带蓝紫色金属光泽。",
+    "features": [
+      "卵圆或短柱形花头下方有深裂、带刺的蓝色苞片",
+      "苞片向外展开，像精细的镂空领圈"
+    ],
+    "comparison": "蓝刺头更接近圆球，而且缺少这种醒目的镂空苞片领圈。",
+    "tip": "卵圆或短柱形花头下方有深裂、带刺的蓝色苞片。",
+    "sources": [
+      {
+        "label": "英国皇家园艺学会",
+        "url": "https://www.rhs.org.uk/plants/6778/eryngium-alpinum/details"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "红唇卡特兰",
+    "scientific": "Cattleya labiata（及近缘园艺类型）",
+    "family": "兰科",
+    "habit": "附生兰，常见于温暖、通风的栽培环境；具有假鳞茎。",
+    "features": [
+      "宽大的粉紫色花被围绕卷成喇叭状的唇瓣",
+      "唇瓣颜色较深，常有紫红色皱边和黄白色喉部"
+    ],
+    "comparison": "蝴蝶兰唇瓣通常较小，卡特兰的唇瓣往往占据花面显著位置。",
+    "tip": "宽大的粉紫色花被围绕卷成喇叭状的唇瓣。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/cattleya/"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "鲍登纳丽花",
+    "scientific": "Nerine bowdenii",
+    "family": "石蒜科",
+    "habit": "多年生球根植物，常在秋季抽出花葶；偏好排水良好的向阳位置。",
+    "features": [
+      "多朵粉红色花从花葶顶端放射排列",
+      "六片狭长花被片边缘起波，向后弯曲，雄蕊明显伸出"
+    ],
+    "comparison": "与石蒜相比，纳丽花的花被片通常稍宽，花瓣波褶很醒目。",
+    "tip": "多朵粉红色花从花葶顶端放射排列。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/nerine-bowdenii/"
+      },
+      {
+        "label": "南非国家生物多样性研究所",
+        "url": "https://pza.sanbi.org/nerine-bowdenii"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "大星芹",
+    "scientific": "Astrantia major",
+    "family": "伞形科",
+    "habit": "多年生草本，喜欢凉爽、湿润的半阴花境。",
+    "features": [
+      "中心密集小花像一枚小针垫，外围是一圈尖形纸质苞片",
+      "苞片有绿色或粉红色脉纹，叶片掌状分裂"
+    ],
+    "comparison": "外围看似花瓣的部分是苞片，边缘尖细，与菊花宽舌状花不同。",
+    "tip": "中心密集小花像一枚小针垫，外围是一圈尖形纸质苞片。",
+    "sources": [
+      {
+        "label": "英国皇家园艺学会",
+        "url": "https://www.rhs.org.uk/plants/1870/astrantia-major/details"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "姜荷花",
+    "scientific": "Curcuma alismatifolia",
+    "family": "姜科",
+    "habit": "有地下根茎的多年生草本，温暖季节生长，叶片长披针形。",
+    "features": [
+      "直立花序上部有粉紫色大苞片，层层叠成杯状",
+      "下部苞片较绿，真正的小花藏在苞片之间"
+    ],
+    "comparison": "与郁金香相比，姜荷花的“花朵”由许多层苞片组成，叶也更狭长。",
+    "tip": "直立花序上部有粉紫色大苞片，层层叠成杯状。",
+    "sources": [
+      {
+        "label": "英国皇家植物园 · 姜荷花",
+        "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A796420-1/general-information"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "东方铁筷子",
+    "scientific": "Helleborus orientalis（园艺类群）",
+    "family": "毛茛科",
+    "habit": "多年生草本，常在冬末至春季开花；偏好半阴和排水良好的土壤。",
+    "features": [
+      "花常微微下垂，五片宽大的萼片呈白、粉、紫等色",
+      "中央雄蕊很多，内侧常有斑点，叶片掌状分裂"
+    ],
+    "comparison": "花后有色萼片会保留较久，与很快脱落的普通花瓣不同。",
+    "tip": "花常微微下垂，五片宽大的萼片呈白、粉、紫等色。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/helleborus-orientalis/"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "非洲菊",
+    "scientific": "Gerbera jamesonii（园艺类群）",
+    "family": "菊科",
+    "habit": "多年生草本，又称扶郎花；常作切花，喜明亮、通风环境。",
+    "features": [
+      "大花头单生在长而少叶的花葶上，外围舌状花整齐",
+      "花盘周围常有多层颜色不同的小花，叶丛集中在基部"
+    ],
+    "comparison": "向日葵通常有粗壮带叶的茎，非洲菊的花葶较光洁，叶多在基部。",
+    "tip": "大花头单生在长而少叶的花葶上，外围舌状花整齐。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/gerbera-jamesonii/"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "黄水仙",
+    "scientific": "Narcissus pseudonarcissus（及近缘园艺类型）",
+    "family": "石蒜科",
+    "habit": "春季球根花卉，叶片带状；常用于草坪、花境和盆栽。",
+    "features": [
+      "六片花被围绕中央喇叭形副花冠",
+      "副花冠常为黄色，外圈花被可以同色或更浅"
+    ],
+    "comparison": "黄色喇叭状副花冠是关键，与百合单纯的六片花被结构不同。",
+    "tip": "六片花被围绕中央喇叭形副花冠。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/narcissus-pseudonarcissus/"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "唐菖蒲",
+    "scientific": "Gladiolus（园艺品种）",
+    "family": "鸢尾科",
+    "habit": "具球茎的多年生草本，常作切花；叶片狭长如剑。",
+    "features": [
+      "多朵漏斗形花沿高长花轴排列，常偏向一侧",
+      "花被片大小不一，花喉常有对比色斑块"
+    ],
+    "comparison": "毛地黄也有长花序，但它的花是下垂筒状，唐菖蒲花面更开放。",
+    "tip": "多朵漏斗形花沿高长花轴排列，常偏向一侧。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/gladiolus/"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "一品红",
+    "scientific": "Euphorbia pulcherrima",
+    "family": "大戟科",
+    "habit": "常绿灌木，常作节庆盆花；偏好温暖明亮环境。",
+    "features": [
+      "枝顶红色、粉色或乳白色部分是彩色苞片",
+      "真正的花很小，聚在苞片中央，常呈黄绿色"
+    ],
+    "comparison": "不要把红叶当花瓣；中央一簇小杯状结构才是识别重点。",
+    "tip": "枝顶红色、粉色或乳白色部分是彩色苞片。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/euphorbia-pulcherrima/"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "洋桔梗（深蓝型）",
+    "scientific": "Eustoma grandiflorum（园艺品种）",
+    "family": "龙胆科",
+    "habit": "常作一年生或二年生切花，茎直立，叶片灰绿而对生。",
+    "features": [
+      "宽大的花冠呈杯状或漏斗状，单瓣型中央常有深色花喉",
+      "花瓣质感柔软，叶片全缘并常抱茎"
+    ],
+    "comparison": "与桔梗相比，洋桔梗叶片更灰绿，花冠更像柔软的大杯，花蕾不呈气球形。",
+    "tip": "宽大的花冠呈杯状或漏斗状，单瓣型中央常有深色花喉。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/eustoma-grandiflorum/"
+      }
+    ],
+    "name_note": "数据集称作“bolero deep blue”，这里介绍对应的深蓝色洋桔梗园艺类型。"
+  },
+  {
+    "id": 46,
+    "name": "桂竹香",
+    "scientific": "Erysimum cheiri",
+    "family": "十字花科",
+    "habit": "常作二年生草花或短寿多年生植物；喜日照和良好排水。",
+    "features": [
+      "四片花瓣呈十字形排列，常见黄、橙、褐红色",
+      "多朵花沿枝顶密集开放，叶片狭长"
+    ],
+    "comparison": "紫罗兰也属十字花科，可结合窄叶和黄褐色花簇分辨。",
+    "tip": "四片花瓣呈十字形排列，常见黄、橙、褐红色。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/erysimum-x-cheiri/"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "万寿菊",
+    "scientific": "Tagetes erecta",
+    "family": "菊科",
+    "habit": "一年生草本，喜温暖和日照；花坛中常见大球状品种。",
+    "features": [
+      "黄色或橙色头状花序饱满，重瓣品种像绒球",
+      "叶片羽状分裂，小叶边缘有锯齿"
+    ],
+    "comparison": "金盏花叶片较完整，万寿菊的羽状复叶是重要区别。",
+    "tip": "黄色或橙色头状花序饱满，重瓣品种像绒球。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/tagetes-erecta/"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "毛茛",
+    "scientific": "Ranunculus（毛茛属）",
+    "family": "毛茛科",
+    "habit": "草本类群，多见于草地或较湿润环境；不同种的生境有所差异。",
+    "features": [
+      "常见五片亮黄色花瓣，表面有明显光泽",
+      "中央密集雄蕊围住许多小心皮，叶片常分裂"
+    ],
+    "comparison": "金莲花的花被常包成球状，毛茛单瓣类型更平展、简洁。",
+    "tip": "常见五片亮黄色花瓣，表面有明显光泽。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/ranunculus/"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "滨菊",
+    "scientific": "Leucanthemum vulgare",
+    "family": "菊科",
+    "habit": "多年生草本，常见于开阔草地和向阳花境。",
+    "features": [
+      "黄色圆花盘外是一圈整齐的白色舌状花",
+      "花头常单生在花茎顶端，叶片边缘有齿"
+    ],
+    "comparison": "与雏菊相比，滨菊通常花茎和花头更大，不能只依据白黄配色判断。",
+    "tip": "黄色圆花盘外是一圈整齐的白色舌状花。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/leucanthemum-vulgare/"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "蒲公英",
+    "scientific": "Taraxacum（蒲公英属）",
+    "family": "菊科",
+    "habit": "多年生草本，叶片形成贴地莲座；常见于草坪和路旁。",
+    "features": [
+      "黄色花头由许多细舌状小花组成，没有深色中心花盘",
+      "花葶不分枝，花后形成带冠毛的种子球"
+    ],
+    "comparison": "款冬开花时常还没有宽叶，且花茎有鳞片；蒲公英的花葶较光滑。",
+    "tip": "黄色花头由许多细舌状小花组成，没有深色中心花盘。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/taraxacum-officinale/"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "矮牵牛",
+    "scientific": "Petunia（园艺品种）",
+    "family": "茄科",
+    "habit": "常作一年生花坛和垂吊植物，喜充足光照；叶茎常略有黏毛。",
+    "features": [
+      "宽漏斗形花冠五裂，颜色和斑纹变化很大",
+      "花多单生于叶腋，叶片为柔软的卵形"
+    ],
+    "comparison": "真正牵牛花多为攀缘藤本，矮牵牛通常丛生或下垂，不靠缠绕攀爬。",
+    "tip": "宽漏斗形花冠五裂，颜色和斑纹变化很大。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/petunia-x-hybrida/"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "野生三色堇",
+    "scientific": "Viola tricolor",
+    "family": "堇菜科",
+    "habit": "一年生或短寿多年生草本，株型小；喜欢凉爽环境。",
+    "features": [
+      "五片花瓣大小和朝向不完全相同，常有紫黄白组合",
+      "下方花瓣有引向花心的深色细线，花后有短距"
+    ],
+    "comparison": "与普通五瓣对称花不同，堇菜的花明显有上下方向，底瓣常更醒目。",
+    "tip": "五片花瓣大小和朝向不完全相同，常有紫黄白组合。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/viola-tricolor/"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "报春花",
+    "scientific": "Primula（园艺类群）",
+    "family": "报春花科",
+    "habit": "多为多年生草本，常在凉爽季节观赏；叶片通常聚成基生叶丛。",
+    "features": [
+      "花冠平展成五裂，裂片端部常有浅缺口",
+      "花心常形成黄色或对比色花眼，叶面可见皱褶"
+    ],
+    "comparison": "福禄考常有明显直立茎和对生叶，报春花的叶丛更贴近地面。",
+    "tip": "花冠平展成五裂，裂片端部常有浅缺口。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/primula/"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "向日葵",
+    "scientific": "Helianthus annuus",
+    "family": "菊科",
+    "habit": "一年生高大草本，适合向阳环境；叶片宽大且通常较粗糙。",
+    "features": [
+      "金黄色舌状花围绕宽大的中央花盘",
+      "成熟花盘由密集小花与随后形成的果实组成，花头下有多层绿苞片"
+    ],
+    "comparison": "黑心菊的花盘相对较小且常高高隆起，向日葵常有更宽的盘面。",
+    "tip": "金黄色舌状花围绕宽大的中央花盘。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/helianthus-annuus/"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "花葵类",
+    "scientific": "Malva / Lavatera（图示类型）",
+    "family": "锦葵科",
+    "habit": "草本至小灌木类群，叶片常掌状浅裂；图示植株花朵疏生。",
+    "features": [
+      "粉紫色五瓣花有明显的深色放射脉纹",
+      "花心可见短的雄蕊柱，花蕾外有绿色萼片"
+    ],
+    "comparison": "与天竺葵密集伞状花簇不同，参考图中的花更接近花葵类的单朵浅漏斗形花。",
+    "tip": "粉紫色五瓣花有明显的深色放射脉纹。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/malva-trimestris/"
+      }
+    ],
+    "name_note": "本类英文标签为 pelargonium，但当前参考图呈现花葵类特征。此处按图示介绍，具体物种尚不能确定。"
+  },
+  {
+    "id": 56,
+    "name": "大丽花「兰达夫主教」",
+    "scientific": "Dahlia 'Bishop of Llandaff'",
+    "family": "菊科",
+    "habit": "具块根的多年生园艺品种；常用于日照充足的夏秋花境。",
+    "features": [
+      "红色单瓣至半重瓣花头，中间露出黄色小花盘",
+      "叶片与茎常带很深的紫铜色或近黑色"
+    ],
+    "comparison": "区别于很多重瓣大丽花，本品种能看见花盘，深色叶片也很重要。",
+    "tip": "红色单瓣至半重瓣花头，中间露出黄色小花盘。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/dahlia/"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "山桃草",
+    "scientific": "Oenothera lindheimeri",
+    "family": "柳叶菜科",
+    "habit": "多年生草本，细长花枝轻盈；适合向阳、排水好的花境。",
+    "features": [
+      "小花常只有四片白色或粉色花瓣，集中在花心上侧",
+      "细长雄蕊向外伸出，多朵花在长花枝上陆续开放"
+    ],
+    "comparison": "与成团的福禄考相比，山桃草花朵更稀疏，像停在细枝上的小蝶。",
+    "tip": "小花常只有四片白色或粉色花瓣，集中在花心上侧。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/oenothera-lindheimeri/"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "天竺葵",
+    "scientific": "Pelargonium（园艺类群）",
+    "family": "牻牛儿苗科",
+    "habit": "常作盆栽的多年生草本或亚灌木，喜明亮通风，怕长期积水。",
+    "features": [
+      "许多红、粉、白色小花组成近球形花簇",
+      "叶片多为圆形至肾形，边缘波齿状，部分有深色环纹"
+    ],
+    "comparison": "植物学上的老鹳草属Geranium多为五瓣平展散生花，园艺天竺葵常成明显花球。",
+    "tip": "许多红、粉、白色小花组成近球形花簇。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/pelargonium/"
+      }
+    ],
+    "name_note": "数据集使用 geranium；此处按参考图中的园艺天竺葵介绍，与植物学上的老鹳草属（Geranium）不同。"
+  },
+  {
+    "id": 59,
+    "name": "橙色大丽花",
+    "scientific": "Dahlia（橙色园艺品种）",
+    "family": "菊科",
+    "habit": "具块根的多年生草本，常在温暖季节开花；花色属于园艺性状。",
+    "features": [
+      "橙色花头可见多层整齐或卷曲的舌状花",
+      "花瓣从中心向外逐层展开，叶片较宽且常有齿"
+    ],
+    "comparison": "本类与粉黄大丽花主要按花色区分，不是两个独立的植物属。",
+    "tip": "橙色花头可见多层整齐或卷曲的舌状花。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/dahlia/"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "name": "粉黄大丽花",
+    "scientific": "Dahlia（粉黄园艺品种）",
+    "family": "菊科",
+    "habit": "多年生园艺花卉，地下有块根；在向阳花境中常见。",
+    "features": [
+      "花头常由粉色外瓣和偏黄色内瓣构成渐变",
+      "重瓣花层丰富，瓣形可宽可尖，整体近圆"
+    ],
+    "comparison": "花色会随品种、光线和花龄改变，需结合大丽花的叶形与花头结构。",
+    "tip": "花头常由粉色外瓣和偏黄色内瓣构成渐变。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/dahlia/"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "红苞距药姜",
+    "scientific": "Cautleya spicata",
+    "family": "姜科",
+    "habit": "多年生草本，多见于湿润山地；喜欢凉爽、半阴环境。",
+    "features": [
+      "黄色小花从深红色苞片之间伸出",
+      "花序短而直立，红黄相间，叶片披针形并沿茎排列"
+    ],
+    "comparison": "与红姜花相比，本类花序较细，黄色花朵明显外露。",
+    "tip": "黄色小花从深红色苞片之间伸出。",
+    "sources": [
+      {
+        "label": "中国植物志英文版",
+        "url": "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028357"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "秋牡丹",
+    "scientific": "Anemone hupehensis（及园艺杂交类群）",
+    "family": "毛茛科",
+    "habit": "多年生草本，常在夏末至秋季开花；长花梗从叶丛上方伸出。",
+    "features": [
+      "粉色或白色花较平展，中央有一圈黄色雄蕊",
+      "花被片较宽，花梗分枝，基生叶通常分裂"
+    ],
+    "comparison": "与牡丹并非同属；秋牡丹多为简洁的开放花面，茎细而高。",
+    "tip": "粉色或白色花较平展，中央有一圈黄色雄蕊。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/eriocapitella-hupehensis/"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "黑心金光菊",
+    "scientific": "Rudbeckia hirta（及近缘园艺类型）",
+    "family": "菊科",
+    "habit": "一年生至短寿多年生草本，喜阳光；茎叶常有粗毛。",
+    "features": [
+      "黄或橙黄色舌状花围绕深褐色至黑色的凸起花盘",
+      "中央花盘常像小圆锥，外围花瓣可有棕红色基斑"
+    ],
+    "comparison": "紫松果菊常有粉紫色下垂花瓣，黑心金光菊多为黄色，花盘颜色更深。",
+    "tip": "黄或橙黄色舌状花围绕深褐色至黑色的凸起花盘。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "银叶旋花",
+    "scientific": "Convolvulus cneorum",
+    "family": "旋花科",
+    "habit": "常绿小灌木，叶片覆银色绢毛；适合日照足、排水好的位置。",
+    "features": [
+      "白色漏斗形花中央常带淡黄色",
+      "狭长银灰叶与粉红色花蕾形成对比"
+    ],
+    "comparison": "不像很多牵牛花那样长成缠绕藤本，银叶旋花多形成圆整小灌丛。",
+    "tip": "白色漏斗形花中央常带淡黄色。",
+    "sources": [
+      {
+        "label": "英国皇家园艺学会",
+        "url": "https://www.rhs.org.uk/plants/4333/convolvulus-cneorum/details"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "花菱草",
+    "scientific": "Eschscholzia californica",
+    "family": "罂粟科",
+    "habit": "常作一年生草花，耐较干燥环境；喜欢充足日照。",
+    "features": [
+      "四片橙黄花瓣围成杯状，花开时盘面较平",
+      "叶片灰绿色、细裂，花蕾有尖锥形的萼帽"
+    ],
+    "comparison": "毛茛花瓣常更有亮光且多为五瓣，花菱草通常四瓣，叶片更细碎。",
+    "tip": "四片橙黄花瓣围成杯状，花开时盘面较平。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/eschscholzia-californica/"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "蓝目菊",
+    "scientific": "Osteospermum（园艺品种）",
+    "family": "菊科",
+    "habit": "多年生草本或亚灌木，常作盆花；喜明亮、排水良好的环境。",
+    "features": [
+      "白、粉或紫色舌状花围绕常呈蓝紫色的花盘",
+      "部分品种舌状花中段收窄，末端像小匙"
+    ],
+    "comparison": "与白色滨菊相比，本类花盘常偏蓝紫，花瓣背面也常有较深颜色。",
+    "tip": "白、粉或紫色舌状花围绕常呈蓝紫色的花盘。",
+    "sources": [
+      {
+        "label": "英国皇家园艺学会 · 蓝目菊园艺品种",
+        "url": "https://www.rhs.org.uk/plants/317161/osteospermum-in-the-pink/details"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "春番红花",
+    "scientific": "Crocus vernus（园艺类群）",
+    "family": "鸢尾科",
+    "habit": "低矮球茎植物，早春开花；叶片细长，常带中央浅色纵线。",
+    "features": [
+      "六片花被围成杯形，紫、白或条纹色常见",
+      "花直接从地面附近伸出，中央可见醒目的黄色花药"
+    ],
+    "comparison": "秋水仙常在秋季开花，单靠花色不能区分，应同时看叶片与花期。",
+    "tip": "六片花被围成杯形，紫、白或条纹色常见。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/crocus/"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "有髯鸢尾",
+    "scientific": "Iris（有髯鸢尾园艺类群）",
+    "family": "鸢尾科",
+    "habit": "根茎多年生草本，叶片剑形并呈扇状；喜欢阳光和良好排水。",
+    "features": [
+      "三片外花被向下展开，三片内花被常向上拱起",
+      "外花被中央有一条毛刷状“髯毛”，是重要特征"
+    ],
+    "comparison": "黄菖蒲没有这种明显的外花被髯毛，不能仅凭鸢尾形花冠归为本类。",
+    "tip": "三片外花被向下展开，三片内花被常向上拱起。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/iris-x-germanica/"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "银莲花",
+    "scientific": "Anemone（园艺类群）",
+    "family": "毛茛科",
+    "habit": "多年生草本，部分类型具块茎；常用于凉爽季节的花坛。",
+    "features": [
+      "宽大的花被片围成敞开的碗形，常见红、紫、白色",
+      "中央雄蕊形成醒目的深色或黄色环，叶片多分裂"
+    ],
+    "comparison": "与虞美人相比，银莲花没有典型的盘状柱头，叶片和花心结构也不同。",
+    "tip": "宽大的花被片围成敞开的碗形，常见红、紫、白色。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/anemone/"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "name": "树罂粟",
+    "scientific": "Romneya coulteri",
+    "family": "罂粟科",
+    "habit": "高大的多年生草本至亚灌木，适合温暖、向阳、排水好的位置。",
+    "features": [
+      "大型白花的花瓣薄而起皱，中央是一团金黄色雄蕊",
+      "叶片灰绿并有裂片，植株可长成较高的丛"
+    ],
+    "comparison": "与白色虞美人相比，树罂粟株型更高大，金黄花心尤其浓密。",
+    "tip": "大型白花的花瓣薄而起皱，中央是一团金黄色雄蕊。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/romneya-coulteri/"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "勋章菊",
+    "scientific": "Gazania（园艺品种）",
+    "family": "菊科",
+    "habit": "低矮草本，喜日照、较耐干旱；花在强光下更易充分展开。",
+    "features": [
+      "舌状花常有橙黄条纹或基部深色斑，形成环状“勋章”",
+      "叶片狭长，背面常带浅色绒毛，花头贴近低矮叶丛"
+    ],
+    "comparison": "与金盏花相比，勋章菊常有更明确的环状眼斑和狭长叶片。",
+    "tip": "舌状花常有橙黄条纹或基部深色斑，形成环状“勋章”。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/gazania-rigens/"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "杜鹃花",
+    "scientific": "Rhododendron（杜鹃园艺类群）",
+    "family": "杜鹃花科",
+    "habit": "常绿或落叶灌木，园艺种类很多；多偏好酸性、湿润而不积水的土壤。",
+    "features": [
+      "漏斗形花冠常五裂，一侧花瓣有深色斑点",
+      "雄蕊细长外伸，花朵在枝端成簇开放"
+    ],
+    "comparison": "与矮牵牛相比，杜鹃有木质枝条，花朵常能看见外伸的细长雄蕊。",
+    "tip": "漏斗形花冠常五裂，一侧花瓣有深色斑点。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/rhododendron/"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "睡莲",
+    "scientific": "Nymphaea（园艺类群）",
+    "family": "睡莲科",
+    "habit": "多年生水生植物，根茎扎在水底；叶片多浮在水面。",
+    "features": [
+      "花瓣狭长而多层，花心有密集黄色雄蕊",
+      "近圆形叶片通常有一个明显缺口，浮水生长"
+    ],
+    "comparison": "荷花的叶片常高出水面且没有睡莲式深缺口，花心还会形成莲蓬。",
+    "tip": "花瓣狭长而多层，花心有密集黄色雄蕊。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/nymphaea/"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "月季与玫瑰类",
+    "scientific": "Rosa（园艺品种）",
+    "family": "蔷薇科",
+    "habit": "木本灌木或攀缘植物，常用于庭院和切花；多数需要充足光照。",
+    "features": [
+      "单瓣或重瓣花围绕花心层层展开，花色变化很大",
+      "叶片常为奇数羽状复叶，小叶有锯齿，枝条常有皮刺"
+    ],
+    "comparison": "与山茶相比，月季玫瑰类多为复叶；山茶通常是厚实的单叶。",
+    "tip": "单瓣或重瓣花围绕花心层层展开，花色变化很大。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/rosa/"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "曼陀罗",
+    "scientific": "Datura（曼陀罗属）",
+    "family": "茄科",
+    "habit": "一年生或多年生草本，喜温暖和日照；叶片较大，果实常有刺。",
+    "features": [
+      "大型喇叭形花多向上或斜上开放，花口五角明显",
+      "花筒很长，常见白色、淡紫色，也有重瓣品种"
+    ],
+    "comparison": "木本曼陀罗的花通常明显下垂，本类Datura的花多向上，果实常带刺。",
+    "tip": "大型喇叭形花多向上或斜上开放，花口五角明显。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/datura-stramonium/"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "牵牛花",
+    "scientific": "Ipomoea（园艺类群）",
+    "family": "旋花科",
+    "habit": "多为缠绕生长的藤本，以茎攀附；常见于篱笆和花架。",
+    "features": [
+      "漏斗形花冠有五条放射状折纹，花喉常较浅",
+      "叶片多呈心形或分裂，细茎可缠绕支撑物"
+    ],
+    "comparison": "矮牵牛一般不缠绕攀爬，辨认时同时看茎的生长方式。",
+    "tip": "漏斗形花冠有五条放射状折纹，花喉常较浅。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/ipomoea/"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "蓝花西番莲",
+    "scientific": "Passiflora caerulea",
+    "family": "西番莲科",
+    "habit": "多年生攀缘藤本，用卷须攀附；适合温暖、向阳的位置。",
+    "features": [
+      "花面有多圈蓝白相间的细丝状副花冠",
+      "花心的雄蕊与柱头高高架起，结构像小型转盘"
+    ],
+    "comparison": "副花冠细丝加上高架的花心十分独特，不宜只看外圈白色花被。",
+    "tip": "花面有多圈蓝白相间的细丝状副花冠。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "name": "荷花",
+    "scientific": "Nelumbo nucifera",
+    "family": "莲科",
+    "habit": "多年生水生植物，地下有藕状根茎；叶柄和花梗可挺出水面。",
+    "features": [
+      "多层宽花瓣包围黄色莲蓬状花托",
+      "圆形盾状叶常高出水面，叶柄连接在叶片背面中央附近"
+    ],
+    "comparison": "睡莲叶多浮水且带缺口；荷叶通常圆整，花心有明显莲蓬结构。",
+    "tip": "多层宽花瓣包围黄色莲蓬状花托。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/nelumbo-nucifera/"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "油点草",
+    "scientific": "Tricyrtis（油点草属）",
+    "family": "百合科",
+    "habit": "多年生草本，常见于林下或半阴花境；偏好湿润、凉爽环境。",
+    "features": [
+      "六片花被展开成星形，布满紫褐色点斑",
+      "花心花柱分枝醒目，花较小，叶片常沿茎排列"
+    ],
+    "comparison": "卷丹花大且花被强烈反卷，油点草花小、平展，点斑细密。",
+    "tip": "六片花被展开成星形，布满紫褐色点斑。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/tricyrtis-hirta/"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "name": "红掌",
+    "scientific": "Anthurium andraeanum（园艺类群）",
+    "family": "天南星科",
+    "habit": "热带常绿草本，常作室内盆花；喜欢温暖、明亮散射光。",
+    "features": [
+      "红、粉或白色佛焰苞常呈心形，表面光亮",
+      "中央肉穗花序像一根突出的圆柱，上面密布小花"
+    ],
+    "comparison": "与马蹄莲相比，红掌的佛焰苞更平展，通常不卷成深漏斗。",
+    "tip": "红、粉或白色佛焰苞常呈心形，表面光亮。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/anthurium-andraeanum/"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "name": "鸡蛋花",
+    "scientific": "Plumeria（鸡蛋花属）",
+    "family": "夹竹桃科",
+    "habit": "热带灌木或小乔木，枝条较粗；喜欢温暖和充足日照。",
+    "features": [
+      "五片厚质花瓣旋转排列，常见白边黄心，也有粉红品种",
+      "花朵在枝端成簇开放，叶片大而长"
+    ],
+    "comparison": "与长春花相比，鸡蛋花花瓣更厚，枝条粗，叶片也明显更大。",
+    "tip": "五片厚质花瓣旋转排列，常见白边黄心，也有粉红品种。",
+    "sources": [
+      {
+        "label": "新加坡国家公园局 · 鸡蛋花属代表种",
+        "url": "https://www.nparks.gov.sg/FloraFaunaWeb/Flora/3/0/3074"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "铁线莲",
+    "scientific": "Clematis（园艺品种）",
+    "family": "毛茛科",
+    "habit": "多年生藤本或草本，许多品种借叶柄攀附；喜欢根部凉爽、枝叶有光的环境。",
+    "features": [
+      "大花园艺品种常有四至八片宽大的彩色萼片",
+      "中央雄蕊密集，花被常带中线或双色纹，叶片多为复叶"
+    ],
+    "comparison": "外圈显眼部分主要是萼片；与牵牛花的合瓣漏斗状花冠不同。",
+    "tip": "大花园艺品种常有四至八片宽大的彩色萼片。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/clematis/"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "name": "朱槿",
+    "scientific": "Hibiscus rosa-sinensis（园艺类群）",
+    "family": "锦葵科",
+    "habit": "热带常绿灌木，又称扶桑；适合温暖、日照充足的位置。",
+    "features": [
+      "五片大花瓣围成敞开的漏斗，常见红、粉、黄等色",
+      "长长的雄蕊柱伸出花面，顶端有分叉柱头"
+    ],
+    "comparison": "木槿也有雄蕊柱，但朱槿常更长、更外伸，叶片通常有光泽。",
+    "tip": "五片大花瓣围成敞开的漏斗，常见红、粉、黄等色。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/hibiscus-rosa-sinensis/"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "name": "耧斗菜",
+    "scientific": "Aquilegia（园艺类群）",
+    "family": "毛茛科",
+    "habit": "多年生草本，多适合凉爽、半阴花境；叶片常分成圆裂小叶。",
+    "features": [
+      "花后方伸出数枚明显花距，像小钩或细管",
+      "花常下垂，外层萼片与内层花瓣可能有两种颜色"
+    ],
+    "comparison": "辨认时最好看侧面，后方的花距比正面的颜色更可靠。",
+    "tip": "花后方伸出数枚明显花距，像小钩或细管。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/aquilegia/"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "沙漠玫瑰",
+    "scientific": "Adenium obesum（园艺类群）",
+    "family": "夹竹桃科",
+    "habit": "肉质灌木，基部常膨大储水；喜欢温暖、强光和良好排水。",
+    "features": [
+      "五裂漏斗形花常有粉红边、浅色花喉，也有重瓣类型",
+      "枝干粗壮，叶片常集中在枝端，基部膨大"
+    ],
+    "comparison": "并非蔷薇科玫瑰，没有典型玫瑰复叶；肥厚枝干是重要特征。",
+    "tip": "五裂漏斗形花常有粉红边、浅色花喉，也有重瓣类型。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/adenium-obesum/"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "name": "树葵",
+    "scientific": "Malva thuringiaca（及近缘园艺类型）",
+    "family": "锦葵科",
+    "habit": "多年生草本，植株较高大；适合向阳、排水良好的花境。",
+    "features": [
+      "粉紫色五瓣花较宽，花瓣有深色脉纹和浅缺口",
+      "花在枝条叶腋连续开放，叶片掌状浅裂"
+    ],
+    "comparison": "与朱槿相比，树葵的雄蕊柱通常较短，花瓣颜色也常更柔和。",
+    "tip": "粉紫色五瓣花较宽，花瓣有深色脉纹和浅缺口。",
+    "sources": [
+      {
+        "label": "英国皇家园艺学会",
+        "url": "https://www.rhs.org.uk/plants/21850/lavatera-thuringiaca/details"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "name": "木兰",
+    "scientific": "Magnolia（木兰属）",
+    "family": "木兰科",
+    "habit": "落叶或常绿乔木、灌木类群；不同种的开花季节和叶性不同。",
+    "features": [
+      "花被片厚实，常为白、粉或紫色，整体呈杯状或展开",
+      "中央雄蕊与心皮沿较长花轴排列，花多较大"
+    ],
+    "comparison": "与山茶相比，木兰花被常更厚、更少层，花心呈较长的柱状结构。",
+    "tip": "花被片厚实，常为白、粉或紫色，整体呈杯状或展开。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/magnolia/"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "name": "仙客来",
+    "scientific": "Cyclamen persicum（园艺品种）",
+    "family": "报春花科",
+    "habit": "块茎多年生草本，常作凉爽季节盆花；叶片从基部成丛长出。",
+    "features": [
+      "花柄弯曲，花冠朝下，花瓣却强烈向上反折",
+      "心形或肾形叶常有银白色花纹"
+    ],
+    "comparison": "向上翻折的花瓣加上带纹心形叶，是与其他盆花区分的关键。",
+    "tip": "花柄弯曲，花冠朝下，花瓣却强烈向上反折。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/cyclamen-persicum/"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "name": "旱金莲",
+    "scientific": "Tropaeolum majus",
+    "family": "旱金莲科",
+    "habit": "常作一年生草花，茎可蔓生；喜欢阳光与排水良好的土壤。",
+    "features": [
+      "橙、黄、红色五瓣花，侧面可见向后伸出的花距",
+      "叶片圆而盾状，叶柄连在叶片背面，叶脉放射展开"
+    ],
+    "comparison": "毛茛科金莲花叶片分裂，本类叶片像小荷叶；也不同于水生豆瓣菜。",
+    "tip": "橙、黄、红色五瓣花，侧面可见向后伸出的花距。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/tropaeolum-majus/"
+      }
+    ],
+    "name_note": "数据集英文名为 watercress；这里按参考图中的旱金莲介绍，不指水生的豆瓣菜。"
+  },
+  {
+    "id": 90,
+    "name": "美人蕉",
+    "scientific": "Canna（园艺品种）",
+    "family": "美人蕉科",
+    "habit": "具根茎的多年生草本，喜温暖；叶片宽大，常用于夏季花境。",
+    "features": [
+      "花瓣状的雄蕊结构宽大，花形不完全对称，常有红黄斑点",
+      "花序直立，叶片宽椭圆至长椭圆形，有明显平行脉"
+    ],
+    "comparison": "与鹤望兰相比，美人蕉没有横向舟形苞片，花面更柔软、更不规则。",
+    "tip": "花瓣状的雄蕊结构宽大，花形不完全对称，常有红黄斑点。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/canna/"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "name": "朱顶红",
+    "scientific": "Hippeastrum（园艺品种）",
+    "family": "石蒜科",
+    "habit": "大型球根植物，叶片带状；常作盆花和切花。",
+    "features": [
+      "数朵大喇叭形花聚在粗壮花葶顶端",
+      "六片花被常有红白条纹或渐变色，中央雄蕊伸出"
+    ],
+    "comparison": "与百合相比，朱顶红的花集中在无叶花葶顶端，叶片多从基部抽出。",
+    "tip": "数朵大喇叭形花聚在粗壮花葶顶端。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/hippeastrum/"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "name": "蜂香薄荷",
+    "scientific": "Monarda（园艺类群）",
+    "family": "唇形科",
+    "habit": "多年生草本，茎常有四棱，叶对生；适合向阳或轻度半阴花境。",
+    "features": [
+      "许多细长唇形小花聚成蓬松的头状花序",
+      "花瓣像向外散开的细带，常见红、粉、紫色，下有苞叶"
+    ],
+    "comparison": "与菊科针垫状花头不同，仔细看可见每朵小花都有细长花筒和唇瓣。",
+    "tip": "许多细长唇形小花聚成蓬松的头状花序。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/monarda/"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "name": "紫花凤梨",
+    "scientific": "Wallisia cyanea",
+    "family": "凤梨科",
+    "habit": "附生多年生草本，叶片狭长成莲座；常作室内观赏盆栽。",
+    "features": [
+      "粉色苞片排成扁平的羽毛或剑鞘状花序",
+      "蓝紫色三瓣小花从苞片边缘依次伸出"
+    ],
+    "comparison": "与球状铁兰不同，图示类型最醒目的是粉色扁平苞片，而非球形叶团。",
+    "tip": "粉色苞片排成扁平的羽毛或剑鞘状花序。",
+    "sources": [
+      {
+        "label": "新加坡国家公园局",
+        "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/5/2514"
+      }
+    ],
+    "name_note": "数据集英文名为 ball moss；当前参考图是粉色扁平花序的紫花凤梨，资料按图示整理。"
+  },
+  {
+    "id": 94,
+    "name": "毛地黄",
+    "scientific": "Digitalis purpurea",
+    "family": "车前科",
+    "habit": "常作二年生草本，先长叶丛再抽花茎；适合凉爽花境。",
+    "features": [
+      "许多下垂的长钟筒状花沿花茎一侧排列",
+      "花喉内常有深色斑点及浅色晕圈，像斑点小手套"
+    ],
+    "comparison": "金鱼草花口像闭拢的嘴，毛地黄花口敞开，筒形更长且下垂。",
+    "tip": "许多下垂的长钟筒状花沿花茎一侧排列。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/digitalis-purpurea/"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "name": "三角梅",
+    "scientific": "Bougainvillea（园艺类群）",
+    "family": "紫茉莉科",
+    "habit": "常绿攀援灌木，枝条常带刺；喜温暖、强光和良好排水。",
+    "features": [
+      "三片纸质彩色苞片围绕一组细小管状花",
+      "真正的小花常为白色或淡色，苞片呈紫、红、橙、白等色"
+    ],
+    "comparison": "显眼的纸片状部分是苞片，不是三片普通花瓣。",
+    "tip": "三片纸质彩色苞片围绕一组细小管状花。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/bougainvillea/"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "山茶花",
+    "scientific": "Camellia（山茶园艺类群）",
+    "family": "山茶科",
+    "habit": "常绿灌木或小乔木，叶片革质；多喜酸性、湿润而不积水的环境。",
+    "features": [
+      "花瓣宽厚，单瓣型中央有一簇金黄色雄蕊，重瓣型层层排列",
+      "叶片深绿有光泽，边缘细锯齿，为单叶"
+    ],
+    "comparison": "与月季玫瑰相比，山茶没有典型羽状复叶，枝条也通常没有明显皮刺。",
+    "tip": "花瓣宽厚，单瓣型中央有一簇金黄色雄蕊，重瓣型层层排列。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/camellia/"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "风铃花（苘麻类）",
+    "scientific": "Abutilon（园艺类群）",
+    "family": "锦葵科",
+    "habit": "灌木或亚灌木类群，常作温暖地区盆栽；叶片可呈掌状浅裂。",
+    "features": [
+      "花柄细长，花朵多向下垂成钟形，花瓣有清楚的深色脉纹",
+      "叶片常像小枫叶，花色可为黄、粉、橙或红色"
+    ],
+    "comparison": "与桔梗科风铃草不同，本类叶片常宽而掌裂，花中可见锦葵科的雄蕊柱。",
+    "tip": "花柄细长，花朵多向下垂成钟形，花瓣有清楚的深色脉纹。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/abutilon/"
+      }
+    ],
+    "name_note": "数据集英文名 mallow 含义较宽。此处按参考图中的苘麻类园艺植物介绍，不能仅凭图片确定具体品种。"
+  },
+  {
+    "id": 98,
+    "name": "翠芦莉",
+    "scientific": "Ruellia simplex",
+    "family": "爵床科",
+    "habit": "多年生草本，茎直立；喜温暖环境，常用于庭院绿化。",
+    "features": [
+      "蓝紫色漏斗形花冠五裂，花瓣略有皱褶",
+      "叶片狭长披针形，通常成对排列，叶脉明显"
+    ],
+    "comparison": "矮牵牛的叶片通常更宽且略有黏毛，翠芦莉的窄长对生叶更醒目。",
+    "tip": "蓝紫色漏斗形花冠五裂，花瓣略有皱褶。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/ruellia-simplex/"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "观赏凤梨",
+    "scientific": "Guzmania（及近缘园艺类型）",
+    "family": "凤梨科",
+    "habit": "热带附生草本类群，叶片形成莲座；喜欢明亮散射光和通风。",
+    "features": [
+      "中央花序有鲜红、橙或黄色的长尖苞片，常呈星状展开",
+      "叶片带状，层层围成中央叶筒，真正花朵较小"
+    ],
+    "comparison": "与紫花凤梨的扁平粉色花序相比，本类通常是立体、放射状的彩色苞片。",
+    "tip": "中央花序有鲜红、橙或黄色的长尖苞片，常呈星状展开。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/guzmania/"
+      }
+    ],
+    "name_note": "“观赏凤梨”涵盖多种园艺植物，本条以图示的星花凤梨类（Guzmania）为主。"
+  },
+  {
+    "id": 100,
+    "name": "天人菊",
+    "scientific": "Gaillardia（园艺类群）",
+    "family": "菊科",
+    "habit": "一年生或多年生草本，常见于阳光充足的花境；较适应干燥环境。",
+    "features": [
+      "舌状花常为红色基部配黄色末端，瓣尖有三裂或齿",
+      "中央花盘隆起，红黄环纹像一圈彩色毯边"
+    ],
+    "comparison": "与勋章菊相比，天人菊中央常更凸起，花瓣末端的裂齿也更明显。",
+    "tip": "舌状花常为红色基部配黄色末端，瓣尖有三裂或齿。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/gaillardia/"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "凌霄",
+    "scientific": "Campsis（凌霄属）",
+    "family": "紫葳科",
+    "habit": "落叶木质藤本，常以气生根攀附墙面或支架；喜阳光。",
+    "features": [
+      "橙红色长喇叭花聚在枝端，花口五裂",
+      "叶片为羽状复叶，小叶边缘有锯齿"
+    ],
+    "comparison": "与牵牛花相比，凌霄花筒厚实，植株有木质枝干和羽状复叶。",
+    "tip": "橙红色长喇叭花聚在枝端，花口五裂。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/campsis-radicans/"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "射干",
+    "scientific": "Iris domestica",
+    "family": "鸢尾科",
+    "habit": "根茎多年生草本，叶片剑形并成扇状；喜欢明亮、排水好的环境。",
+    "features": [
+      "六片橙色花被平展，布满红褐色点斑",
+      "花较小，花后蒴果裂开，露出成簇黑色种子"
+    ],
+    "comparison": "卷丹百合的花被向后强烈反卷且常下垂，射干花面较平，叶片呈鸢尾式扇状。",
+    "tip": "六片橙色花被平展，布满红褐色点斑。",
+    "sources": [
+      {
+        "label": "北卡州立大学园艺资料",
+        "url": "https://plants.ces.ncsu.edu/plants/iris-domestica/"
+      }
+    ]
+  }
+]

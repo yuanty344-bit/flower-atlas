@@ -1,0 +1,716 @@
+[
+  {
+    "id": 1,
+    "name": "粉花月见草",
+    "english": "pink primrose",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 2,
+    "name": "硬叶兜兰",
+    "english": "hard-leaved pocket orchid",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 3,
+    "name": "风铃草",
+    "english": "canterbury bells",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 4,
+    "name": "香豌豆",
+    "english": "sweet pea",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 5,
+    "name": "金盏花",
+    "english": "english marigold",
+    "tip": "观察橙黄色花瓣排列与花盘形态。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 6,
+    "name": "卷丹百合",
+    "english": "tiger lily",
+    "tip": "观察花瓣斑点、反卷形态和伸出的花药。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 7,
+    "name": "蝴蝶兰",
+    "english": "moon orchid",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 8,
+    "name": "鹤望兰",
+    "english": "bird of paradise",
+    "tip": "观察鸟形轮廓与橙蓝色部分的组合。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 9,
+    "name": "乌头属花卉",
+    "english": "monkshood",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 10,
+    "name": "蓝刺头",
+    "english": "globe thistle",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 11,
+    "name": "金鱼草",
+    "english": "snapdragon",
+    "tip": "观察成串的花朵和上下唇形轮廓。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 12,
+    "name": "款冬",
+    "english": "colt's foot",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 13,
+    "name": "帝王花",
+    "english": "king protea",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 14,
+    "name": "矛叶蓟",
+    "english": "spear thistle",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 15,
+    "name": "黄菖蒲",
+    "english": "yellow iris",
+    "tip": "观察黄色花被片的展开方式。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 16,
+    "name": "金莲花属花卉",
+    "english": "globe-flower",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 17,
+    "name": "紫松果菊",
+    "english": "purple coneflower",
+    "tip": "观察中央突起的花盘和周围下垂的花瓣。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 18,
+    "name": "六出花",
+    "english": "peruvian lily",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 19,
+    "name": "桔梗",
+    "english": "balloon flower",
+    "tip": "观察五角星形花冠和花蕾形态。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 20,
+    "name": "白花马蹄莲",
+    "english": "giant white arum lily",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 21,
+    "name": "fire lily",
+    "english": "fire lily",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 22,
+    "name": "山萝卜类",
+    "english": "pincushion flower",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 23,
+    "name": "贝母属花卉",
+    "english": "fritillary",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 24,
+    "name": "红姜花",
+    "english": "red ginger",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 25,
+    "name": "葡萄风信子",
+    "english": "grape hyacinth",
+    "tip": "观察葡萄串状的小花排列。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 26,
+    "name": "虞美人",
+    "english": "corn poppy",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 27,
+    "name": "prince of wales feathers",
+    "english": "prince of wales feathers",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 28,
+    "name": "无茎龙胆",
+    "english": "stemless gentian",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 29,
+    "name": "洋蓟",
+    "english": "artichoke",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 30,
+    "name": "须苞石竹",
+    "english": "sweet william",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 31,
+    "name": "康乃馨",
+    "english": "carnation",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 32,
+    "name": "宿根福禄考",
+    "english": "garden phlox",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 33,
+    "name": "黑种草",
+    "english": "love in the mist",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 34,
+    "name": "波斯菊",
+    "english": "mexican aster",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 35,
+    "name": "高山刺芹",
+    "english": "alpine sea holly",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 36,
+    "name": "红唇卡特兰",
+    "english": "ruby-lipped cattleya",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 37,
+    "name": "cape flower",
+    "english": "cape flower",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 38,
+    "name": "大星芹",
+    "english": "great masterwort",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 39,
+    "name": "姜荷花",
+    "english": "siam tulip",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 40,
+    "name": "铁筷子类",
+    "english": "lenten rose",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 41,
+    "name": "非洲菊",
+    "english": "barbeton daisy",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 42,
+    "name": "黄水仙",
+    "english": "daffodil",
+    "tip": "观察中央杯状副花冠与外围花被片。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 43,
+    "name": "唐菖蒲",
+    "english": "sword lily",
+    "tip": "观察花序上花朵的排列和花冠形态。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 44,
+    "name": "一品红",
+    "english": "poinsettia",
+    "tip": "观察彩色苞片；显眼的红色部分并非花瓣。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 45,
+    "name": "bolero deep blue",
+    "english": "bolero deep blue",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 46,
+    "name": "桂竹香",
+    "english": "wallflower",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 47,
+    "name": "万寿菊",
+    "english": "marigold",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 48,
+    "name": "毛茛属花卉",
+    "english": "buttercup",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 49,
+    "name": "滨菊",
+    "english": "oxeye daisy",
+    "tip": "观察白色舌状花与黄色中央花盘。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 50,
+    "name": "蒲公英",
+    "english": "common dandelion",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 51,
+    "name": "矮牵牛",
+    "english": "petunia",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 52,
+    "name": "野生三色堇",
+    "english": "wild pansy",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 53,
+    "name": "报春花",
+    "english": "primula",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 54,
+    "name": "向日葵",
+    "english": "sunflower",
+    "tip": "观察宽大的中央花盘与外围黄色舌状花。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 55,
+    "name": "天竺葵",
+    "english": "pelargonium",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 56,
+    "name": "大丽花（Bishop of Llandaff）",
+    "english": "bishop of llandaff",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 57,
+    "name": "山桃草",
+    "english": "gaura",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 58,
+    "name": "老鹳草属花卉",
+    "english": "geranium",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 59,
+    "name": "橙色大丽花",
+    "english": "orange dahlia",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 60,
+    "name": "粉黄大丽花",
+    "english": "pink-yellow dahlia?",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 61,
+    "name": "穗花姜",
+    "english": "cautleya spicata",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 62,
+    "name": "秋牡丹",
+    "english": "japanese anemone",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 63,
+    "name": "黑心金光菊",
+    "english": "black-eyed susan",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 64,
+    "name": "银叶旋花",
+    "english": "silverbush",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 65,
+    "name": "花菱草",
+    "english": "californian poppy",
+    "tip": "观察杯状花冠和柔薄的花瓣。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 66,
+    "name": "蓝目菊",
+    "english": "osteospermum",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 67,
+    "name": "春番红花",
+    "english": "spring crocus",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 68,
+    "name": "德国鸢尾类",
+    "english": "bearded iris",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 69,
+    "name": "银莲花类",
+    "english": "windflower",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 70,
+    "name": "木罂粟",
+    "english": "tree poppy",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 71,
+    "name": "勋章菊",
+    "english": "gazania",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 72,
+    "name": "杜鹃花",
+    "english": "azalea",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 73,
+    "name": "睡莲",
+    "english": "water lily",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 74,
+    "name": "蔷薇属园艺花（rose）",
+    "english": "rose",
+    "tip": "观察重叠花瓣；此数据类别不细分玫瑰、月季等园艺名称。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 75,
+    "name": "曼陀罗",
+    "english": "thorn apple",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 76,
+    "name": "牵牛花",
+    "english": "morning glory",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 77,
+    "name": "西番莲",
+    "english": "passion flower",
+    "tip": "观察放射状副花冠和中央结构。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 78,
+    "name": "荷花",
+    "english": "lotus",
+    "tip": "观察花瓣排列与中央莲蓬状花托，注意与睡莲区分。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 79,
+    "name": "油点草",
+    "english": "toad lily",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 80,
+    "name": "红掌",
+    "english": "anthurium",
+    "tip": "观察佛焰苞和中央肉穗花序。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 81,
+    "name": "鸡蛋花",
+    "english": "frangipani",
+    "tip": "观察五片花冠裂片及中心到边缘的颜色变化。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 82,
+    "name": "铁线莲",
+    "english": "clematis",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 83,
+    "name": "朱槿类（hibiscus）",
+    "english": "hibiscus",
+    "tip": "观察宽大的花冠与突出的雄蕊柱。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 84,
+    "name": "耧斗菜",
+    "english": "columbine",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 85,
+    "name": "沙漠玫瑰",
+    "english": "desert-rose",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 86,
+    "name": "树葵",
+    "english": "tree mallow",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 87,
+    "name": "木兰属花卉",
+    "english": "magnolia",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 88,
+    "name": "仙客来",
+    "english": "cyclamen",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 89,
+    "name": "watercress",
+    "english": "watercress",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 90,
+    "name": "美人蕉",
+    "english": "canna lily",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 91,
+    "name": "朱顶红",
+    "english": "hippeastrum",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 92,
+    "name": "美国薄荷",
+    "english": "bee balm",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 93,
+    "name": "球状铁兰",
+    "english": "ball moss",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 94,
+    "name": "毛地黄",
+    "english": "foxglove",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 95,
+    "name": "三角梅",
+    "english": "bougainvillea",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 96,
+    "name": "山茶花",
+    "english": "camellia",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 97,
+    "name": "锦葵",
+    "english": "mallow",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 98,
+    "name": "翠芦莉",
+    "english": "mexican petunia",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 99,
+    "name": "凤梨科花卉",
+    "english": "bromelia",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 100,
+    "name": "天人菊",
+    "english": "blanket flower",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 101,
+    "name": "凌霄",
+    "english": "trumpet creeper",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  },
+  {
+    "id": 102,
+    "name": "射干",
+    "english": "blackberry lily",
+    "tip": "可对照参考图片，观察花瓣形状、花朵排列和花心特征。",
+    "source": "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html"
+  }
+]
